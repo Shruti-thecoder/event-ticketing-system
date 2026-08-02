@@ -7,7 +7,7 @@ function Home() {
     const [loading, setLoading] = useState(true);
 
     useEffect(() => {
-        axios.get('http://192.168.100.28:5000/api/events/all')
+        axios.get('https://event-ticketing-system-d1pg.onrender.com/api/events/all')
             .then(res => {
                 setEvents(res.data);
                 setLoading(false);

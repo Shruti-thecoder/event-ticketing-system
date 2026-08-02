@@ -11,7 +11,7 @@ function BookTicket() {
     const [loading, setLoading] = useState(false);
 
     useEffect(() => {
-        axios.get(`http://192.168.100.28:5000/api/events/${id}`)
+        axios.get(`https://event-ticketing-system-d1pg.onrender.com/api/events/${id}`)
             .then(res => setEvent(res.data))
             .catch(err => console.error(err));
     }, [id]);
@@ -20,7 +20,7 @@ function BookTicket() {
         e.preventDefault();
         setLoading(true);
         try {
-            const res = await axios.post('http://192.168.100.28:5000/api/tickets/book', {
+            const res = await axios.post('https://event-ticketing-system-d1pg.onrender.com/api/tickets/book', {
                 eventId: id,
                 ...form
             });

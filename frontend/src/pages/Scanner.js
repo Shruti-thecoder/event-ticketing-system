@@ -58,7 +58,7 @@ function Scanner() {
         if (!tid) return toast.error('Enter a ticket ID');
         setLoading(true);
         try {
-            const res = await axios.post('http://192.168.100.28:5000/api/tickets/verify', { ticketId: tid });
+            const res = await axios.post('https://event-ticketing-system-d1pg.onrender.com/api/tickets/verify', { ticketId: tid });
             setResult({ success: true, data: res.data });
             toast.success('Check-in successful!');
         } catch (err) {

@@ -1,2 +1,2 @@
-const API_URL = 'http://192.168.100.28:5000';
+const API_URL = 'https://event-ticketing-system-d1pg.onrender.com';
 export default API_URL;
